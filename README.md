@@ -47,7 +47,7 @@ Building **LLM agents, multi-agent systems, and real-world AI products at scale*
 ## 🔧 Active Work
 
 * **Nameguard** - intelligent name validation + suggestion system
-* **server-infra** - infrastructure for deploying AI systems at scale
+* **Own infrastructure** - servers and deploys for running my own products
 * **traceLM** - monitoring and tracking LLM usage
 
 ---
